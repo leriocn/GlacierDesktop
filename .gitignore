@@ -1,0 +1,13 @@
+# The distributable is attached to GitHub Releases.
+*.exe
+*.pdb
+*.obj
+*.log
+*.user
+*.suo
+bin/
+obj/
+.vs/
+.codex-tmp-*/
+Thumbs.db
+Desktop.ini
